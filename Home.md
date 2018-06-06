@@ -1,14 +1,14 @@
 # Short Name
 
-Name of the code pattern
+CASIS Satellite Tracker
 
 # Short Description
 
-Short description of the code pattern
+A tool for tracking the International Space Station and other satellites build with Node Red and IBM Watson.
 
 # Offering Type
 
-Cognitive | Cloud | Emerging Tech
+Cognitive
 
 # Introduction
 
@@ -16,19 +16,19 @@ Two sentence introduction
 
 # Author
 
-By Author A and Author B
+By Scott D'Angelo
 
 # Code
 
-* link to code repo
+* https://github.com/IBM/casis-satellite-tracker
 
 # Demo
 
-* link to demo video
+* N/A
 
 # Video
 
-* link to youtube video
+* TBD
 
 # Overview
 
