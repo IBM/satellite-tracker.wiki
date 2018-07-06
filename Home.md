@@ -1,6 +1,6 @@
 # Short Name
 
-CASIS Satellite Tracker
+Satellite Tracker
 
 # Short Description
 
