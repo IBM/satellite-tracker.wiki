@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-Two sentence introduction
+The skies above us are filled with satellites, many of which enrich our science and understanding of the Earth with data about the weather, climate, natural phenomena, and human activity. We can find and monitor some of these satellites easily using tools from IBM Watson, including Node-RED and Watson Assistant. This Code Pattern will demonstrate how to do that, showing how to easily build the tools and Web UI, and giving a foundation for any developer to build and improve on.
 
 # Author
 
@@ -20,7 +20,7 @@ By Scott D'Angelo
 
 # Code
 
-* https://github.com/IBM/casis-satellite-tracker
+* https://github.com/IBM/satellite-tracker
 
 # Demo
 
@@ -32,12 +32,13 @@ By Scott D'Angelo
 
 # Overview
 
-Two to three sentences about what the code pattern does and uses.
+In this Code Pattern, we will build a satellite tracker using Node-RED and IBM Watson. A flow will be created for connecting a Watson Assistant Chatbot with a node-red-contrib-satellites node, as well as a web UI and worldmap node.
 
-When the reader has completed this code pattern, they will understand how to:
+When the reader has completed this Code Pattern, they will understand how to:
 
-* goal 1
-* goal 2
+* Build a complex flow and web UI using simple Node-RED tools.
+* Implement a chatbot with Watson Assistant and embed it on a web page with Node-RED.
+* Get satellite information for the International Space Station (ISS) and use it in a web app.
 
 # Flow
 
