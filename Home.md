@@ -77,4 +77,6 @@ Try out this Code Pattern to build a satellite tracker using Node-RED and IBM Wa
 
 # Links
 
-* [title](link): description
+* [Node-RED satellite module](https://flows.nodered.org/node/node-red-contrib-satellites)
+* [Node-RED World Map](https://flows.nodered.org/node/node-red-contrib-web-worldmap)
+* [IBM Bot Asset Exchange](https://developer.ibm.com/code/exchanges/bots/)
