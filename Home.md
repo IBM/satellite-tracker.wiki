@@ -61,9 +61,17 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 ## Blog Title
 
+Build a Satellite Tracker with Node-RED and Watson Assistant
+
 ## Blog Author
 
+Scott D'Angelo
+
 ## Blog Content
+
+There are many tools available for building software, including programming languages, frameworks, and editors. But if you haven't tried Node-RED, you may be surprised at how easy it can be to build a complex flow of data that includes hardware monitoring, UI elements, and all the functionality and widgets you might need. We demonstrate one use case by monitoring some of the satellites that orbit the earth. A simple chat bot using IBM Watson Assistant demonstrates how to add these features to any conversation, giving the flexibility to use these tools during the flow of a conversation.
+One of the specialties of Node-RED is in wiring together hardware devices for the Internet of Things. But what if, instead of devices at the edge of the network, we want information about devices at the edge of the Thermosphere? Node-RED offers not only built-in modules, but many contrib nodes created by the community, one of which allows easy monitoring of over 50 satellites. I was actually surprised to learn of the tooling available for HTTP requests, UI features, and custom functions. And, of course, there are nodes available for most of the AI tools offered by IBM Watson.
+Try out this Code Pattern to build a satellite tracker using Node-RED and IBM Watson Assistant. In minutes you can create a prototype for tracking satellites, and gain some insight into how you can customize the Watson tools and Node-RED for your own use cases.
 
 # Links
 
