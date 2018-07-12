@@ -16,7 +16,7 @@ The skies above us are filled with satellites, many of which enrich our science 
 
 # Author
 
-By Scott D'Angelo
+By Scott D'Angelo, Joe Pavitt
 
 # Code
 
