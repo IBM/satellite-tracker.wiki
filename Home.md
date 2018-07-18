@@ -77,6 +77,7 @@ One of the specialties of Node-RED is in wiring together hardware devices for th
 
 Try out this Code Pattern to build a satellite tracker using Node-RED and IBM Watson Assistant. In minutes you can create a prototype for tracking satellites, and gain some insight into how you can customize the Watson tools and Node-RED for your own use cases.
 
+![video-to-gif](https://ibm.box.com/s/71x1jlzpr9kmwrfk400dgf6762irjpx7)
 # Links
 
 * [Node-RED satellite module](https://flows.nodered.org/node/node-red-contrib-satellites)
